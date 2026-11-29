@@ -8,6 +8,12 @@
 
 สำหรับคนทั่วไป OSK อาจเป็นตัวช่วยเฉพาะหน้า แต่สำหรับผู้ที่ใช้แป้นพิมพ์จริงไม่สะดวก เครื่องมือนี้เป็นอีกช่องทางหนึ่งในการเข้าถึงคอมพิวเตอร์ การรู้วิธีเปิดไว้จึงมีประโยชน์ทั้งในบ้าน ห้องเรียน และสำนักงาน
 
+## 🖼️ หน้าตาของ On-Screen Keyboard
+
+![ภาพหน้าต่าง On-Screen Keyboard บน Windows แสดงปุ่มตัวอักษรภาษาอังกฤษ ปุ่มลูกศร และปุ่ม Options](SCREENSHOT1.png)
+
+*ภาพตัวอย่างจากเครื่องจริง: ใช้เมาส์คลิกปุ่มเพื่อพิมพ์ และเลือก **Options** เมื่อต้องการตั้งค่า ภาพนี้แสดงแป้นพิมพ์ภาษาอังกฤษ*
+
 ---
 
 ## 🚀 1. เปิดใช้งานได้อย่างไร?
@@ -120,3 +126,7 @@ Windows มีคีย์บอร์ดบนหน้าจอสองเค
 1. [Microsoft Support — Use the On-Screen Keyboard (OSK) to type](https://support.microsoft.com/en-us/accessibility/windows/use-the-on-screen-keyboard-osk-to-type)
 2. [Microsoft Support — Make your mouse, keyboard, and other input devices easier to use](https://support.microsoft.com/en-us/accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use)
 3. [Microsoft Support — Manage the language and keyboard/input layout settings in Windows](https://support.microsoft.com/en-us/windows/hardware/input-devices/manage-the-language-and-keyboard-input-layout-settings-in-windows)
+
+---
+
+[🏠 กลับสารบัญ](README.md) · [บทความถัดไป: จับภาพหน้าจอ →](article02_snipping_tool.md)
